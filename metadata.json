@@ -1,0 +1,8 @@
+{
+  "name": "Remix Floussi",
+  "description": "Multilingual dark-mode personal finance tracker with accounts, analytics, fixed bills, savings plans, and AI receipt scanning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
